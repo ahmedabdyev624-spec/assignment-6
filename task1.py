@@ -1,2 +1,2 @@
-print('hello')
-print('hi')
+text = input()
+print(text.upper())
