@@ -1,8 +1,4 @@
 text = input()
-count = 0
+words = text.split()
 
-for char in text.lower():
-    if char in "aeiou":
-        count += 1
-
-print("Vowels =", count)
+print("Words =", len(words))
